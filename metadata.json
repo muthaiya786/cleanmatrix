@@ -1,0 +1,6 @@
+{
+  "name": "Clean Matrix — Mechanized Facility Care & Hygiene",
+  "description": "Corporate facility management, mechanized deep cleaning, and certified pest control across Coimbatore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
